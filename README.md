@@ -31,7 +31,8 @@
 Выводится сумма четных цифр исходного натурального числа.
 
 ### Тестирование
-*Скриншоты результата работы программы
+![task2](https://github.com/givemedovkn/lab1/blob/main/scrin%20lab1/task2.png) 
+![task2](https://github.com/givemedovkn/lab1/blob/main/scrin%20lab1/task2%20(1).png) 
 
 # Задание 3
 
@@ -78,6 +79,10 @@
 
 
 ### Тестирование
-*Скриншоты результата работы программы
+![task3](https://github.com/givemedovkn/lab1/blob/main/scrin%20lab1/task3%20add.png) 
+![task3](https://github.com/givemedovkn/lab1/blob/main/scrin%20lab1/task3%20sub.png) 
+![task3](https://github.com/givemedovkn/lab1/blob/main/scrin%20lab1/task3%20mult.png) 
+![task3](https://github.com/givemedovkn/lab1/blob/main/scrin%20lab1/task3%20div.png) 
+![task3](https://github.com/givemedovkn/lab1/blob/main/scrin%20lab1/task3%20exp.png) 
 
 
